@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Test Grade Calculator | XNian Studio</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Test Grade Calculator</h1>
+        <p>
+          Calculate percentages and letter grades with a printable score chart.
+        </p>
+        <a
+          href="https://xnian.app/classroom/grade-calculator/?utm_source=github&utm_medium=referral&utm_campaign=grade_calculator"
+          >Online demo at XNian Studio</a
+        >
+      </header>
+      <section
+        class="tool"
+        data-grade
+        data-ui='{"total":"Total questions","correct":"Correct answers","thresholds":"Minimum percentages by grade","score":"{percent} · Grade {grade}","invalid":"Enter a valid score and thresholds in descending order.","print":"Print chart","chart":"Score chart","percent":"Percentage","grade":"Grade"}'
+        data-astro-cid-la64523k
+      >
+        <div class="tool-body" data-astro-cid-la64523k>
+          <form class="tool-controls" data-astro-cid-la64523k>
+            <div class="tool-row" data-astro-cid-la64523k>
+              <label class="field" data-astro-cid-la64523k
+                ><span data-astro-cid-la64523k>Total questions</span
+                ><input
+                  name="total"
+                  type="number"
+                  min="1"
+                  max="1000"
+                  value="30"
+                  required
+                  data-astro-cid-la64523k /></label
+              ><label class="field" data-astro-cid-la64523k
+                ><span data-astro-cid-la64523k>Correct answers</span
+                ><input
+                  name="correct"
+                  type="number"
+                  min="0"
+                  max="30"
+                  value="25"
+                  required
+                  data-astro-cid-la64523k /></label
+              ><button
+                class="button secondary"
+                type="button"
+                data-print
+                disabled
+                data-astro-cid-la64523k
+              >
+                Print chart
+              </button>
+            </div>
+            <fieldset class="options tool-row" data-astro-cid-la64523k>
+              <legend data-astro-cid-la64523k>
+                Minimum percentages by grade
+              </legend>
+              <label class="field" data-astro-cid-la64523k
+                ><span data-astro-cid-la64523k>A</span
+                ><input
+                  name="threshold"
+                  type="number"
+                  min="0"
+                  max="100"
+                  step="0.01"
+                  value="90"
+                  required
+                  data-astro-cid-la64523k /></label
+              ><label class="field" data-astro-cid-la64523k
+                ><span data-astro-cid-la64523k>B</span
+                ><input
+                  name="threshold"
+                  type="number"
+                  min="0"
+                  max="100"
+                  step="0.01"
+                  value="80"
+                  required
+                  data-astro-cid-la64523k /></label
+              ><label class="field" data-astro-cid-la64523k
+                ><span data-astro-cid-la64523k>C</span
+                ><input
+                  name="threshold"
+                  type="number"
+                  min="0"
+                  max="100"
+                  step="0.01"
+                  value="70"
+                  required
+                  data-astro-cid-la64523k /></label
+              ><label class="field" data-astro-cid-la64523k
+                ><span data-astro-cid-la64523k>D</span
+                ><input
+                  name="threshold"
+                  type="number"
+                  min="0"
+                  max="100"
+                  step="0.01"
+                  value="60"
+                  required
+                  data-astro-cid-la64523k
+              /></label>
+            </fieldset>
+            <output
+              class="status"
+              data-score
+              aria-live="polite"
+              data-astro-cid-la64523k
+            ></output>
+          </form>
+          <div class="worksheet" data-chart hidden data-astro-cid-la64523k>
+            <h2 data-astro-cid-la64523k>Score chart</h2>
+            <table data-astro-cid-la64523k>
+              <thead data-astro-cid-la64523k>
+                <tr data-astro-cid-la64523k>
+                  <th scope="col" data-astro-cid-la64523k>Correct answers</th>
+                  <th scope="col" data-astro-cid-la64523k>Percentage</th>
+                  <th scope="col" data-astro-cid-la64523k>Grade</th>
+                </tr>
+              </thead>
+              <tbody data-astro-cid-la64523k></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+      <footer>
+        <a
+          href="https://xnian.app/classroom/grade-calculator/?utm_source=github&utm_medium=referral&utm_campaign=grade_calculator"
+          >Try Test Grade Calculator online</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>
